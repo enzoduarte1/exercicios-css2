@@ -1,0 +1,146 @@
+* {
+    font-family:'Courier New', Courier, monospace;
+    box-sizing: border-box;
+}
+body {
+    background-color: oklch(88.5% 0.062 18.334);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+.personal-links {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 0px;
+    text-align: center;
+}
+.personal-links a {
+    background-color: white;
+    width: 100%;
+    max-width: 600px;
+    padding: 12px 210px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: black;
+    text-align: center;
+    border: 1.5px solid black;
+}
+.personal-links a:hover {
+    background-color: black;
+    color:oklch(88.5% 0.062 18.334);
+    transition: 0.8s;
+}
+.personal-icons {
+    width: 100%;
+    max-width: 600px;
+    text-decoration: none;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    margin-top: 30px;
+    margin-left: 10px;
+    justify-content: center;
+}
+.personal-icons i {
+    font-size: 22px;
+    color: black;
+}
+.profile-picture {
+    position: relative;
+    width: 550px;
+    height: 550px;
+    border-radius: 25px;
+    object-fit: cover;
+    margin-left: 150px;
+}
+.main-right {
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    align-items: flex-start;
+    text-align: flex-start;
+    margin-right: 150px;
+    margin-bottom: 100px;
+}
+main {
+    flex: 1;
+    display: flex;
+    align-items: center; /* alinha verticalmente */
+    justify-content: space-between; /* separa os lados */
+    padding: 20px;
+}
+.myself-description {
+    font-size: 26px;
+    margin-top: 0px;
+    margin-bottom: 10px;
+}
+.h1-title {
+    font-size: 50px;
+    margin-bottom: 0px;
+}
+.h2-title {
+    margin-top: 40px;
+    margin-left: 30px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: normal;
+}
+.background-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50vw;   /* metade da largura da tela */
+    height: 100vh; /* altura total da tela */
+    object-fit: cover; /* mantém proporção preenchendo */
+    z-index: -1;
+}
+footer {
+    margin-bottom: 0px;
+    margin-left: 30px
+}
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .profile-picture {
+        display: block;
+        width: 80%;
+        max-width: 500px;
+        aspect-ratio: 1 / 1;
+        height: auto;
+        max-height: 500px;
+        margin: 0 auto;
+}
+    .main-right {
+        width: 100%;
+        max-width: 400px;
+        align-items: center;
+        text-align: center;
+        margin-right: 0;
+    }
+
+    .personal-links {
+        align-items: center;
+    }
+
+    .personal-icons {
+        width: 100%;
+        max-width: 350px;
+        margin: 0 auto;
+        padding: 30px;
+    }
+    .background-image {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100vw;   /* isso no caso é largura inteira */
+        height: 62vh; /* e isso aqui eh a altura */
+        object-fit: cover;
+        z-index: -1;
+}
+}

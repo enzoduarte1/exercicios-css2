@@ -1,0 +1,9 @@
+li:nth-child(odd) {
+    color: red;
+}
+a:hover {
+    color: green;
+}
+li::marker {
+    color: blue;
+}
